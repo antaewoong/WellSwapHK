@@ -10,3 +10,7 @@
 2025-08-13 21:48:31,356 - WellSwapHK-AI - INFO - 보험 평가 요청: AIA Hong Kong savings
 2025-08-13 21:48:45,648 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
 2025-08-13 21:48:45,651 - WellSwapHK-AI - INFO - 보험 평가 완료: 14.29초
+2025-08-13 22:28:50,372 - WellSwapHK-AI - INFO - 보험 평가 요청: AIA Hong Kong savings
+2025-08-13 22:28:50,658 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-08-13 22:28:50,660 - WellSwapHK-AI - ERROR - OpenAI API 호출 실패: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************mAUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-08-13 22:28:50,660 - WellSwapHK-AI - ERROR - 보험 평가 실패: 500: AI 처리 실패: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-proj-********************************************************************************************************************************************************mAUA. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
