@@ -1,0 +1,12 @@
+2025-08-13 21:16:39,058 - WellSwapHK-AI - INFO - 🚀 WellSwapHK AI Server 시작
+2025-08-13 21:16:39,115 - WellSwapHK-AI - INFO - ✅ Supabase 연결 성공
+2025-08-13 21:16:39,130 - WellSwapHK-AI - INFO - ✅ OpenAI 연결 성공
+2025-08-13 21:20:06,361 - WellSwapHK-AI - INFO - 보험 평가 요청: AIA Hong Kong savings
+2025-08-13 21:20:17,200 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 21:20:17,219 - WellSwapHK-AI - INFO - 보험 평가 완료: 10.84초
+2025-08-13 21:26:13,818 - WellSwapHK-AI - INFO - 보험 평가 요청: AIA Hong Kong savings
+2025-08-13 21:26:24,242 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 21:26:24,244 - WellSwapHK-AI - INFO - 보험 평가 완료: 10.43초
+2025-08-13 21:48:31,356 - WellSwapHK-AI - INFO - 보험 평가 요청: AIA Hong Kong savings
+2025-08-13 21:48:45,648 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-13 21:48:45,651 - WellSwapHK-AI - INFO - 보험 평가 완료: 14.29초
